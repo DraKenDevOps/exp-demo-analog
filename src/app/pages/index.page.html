@@ -1,0 +1,19 @@
+<input #imageInput type="file" id="imageInput" accept="image/*" (change)="imageInputChange($event)" />
+<div class="card flex flex-wrap gap-6 items-center justify-between">
+    <p-toast />
+    <p-fileupload
+        #fu
+        mode="basic"
+        chooseLabel="Choose"
+        chooseIcon="pi pi-upload"
+        name="demo[]"
+        accept="image/*"
+        maxFileSize="10000000"
+        (onUpload)="onUpload($event)"
+        (change)="imageInputChange($event)"
+    />
+</div>
+<br />
+<canvas id="imageCanvas" #imageCanvas width="640" height="480"></canvas>
+<br />
+<p-button label="RESET" (click)="resetAll()" />

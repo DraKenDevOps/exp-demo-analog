@@ -11,6 +11,9 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     mainFields: ['module'],
   },
+  server: {
+    port: 4200
+  },
   plugins: [
     analog({
       ssr: false,

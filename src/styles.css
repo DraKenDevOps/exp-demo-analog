@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+/* @import url("primeng/"); */
+@import "primeicons/primeicons.css";
+.canvas-container {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#imageCanvas { background-color: #f5f5f5; }
+
+/* canvas { display: block; position: absolute; } */
