@@ -19,7 +19,7 @@
     "@analogjs/content": "^1.21.1",
     "@analogjs/router": "^1.21.1",
     "@angular/animations": "^20.0.0",
-    "@angular/common": "^20.0.0",
+    "@angular/common": "^20.3.14",
     "@angular/compiler": "^20.0.0",
     "@angular/core": "^20.0.0",
     "@angular/forms": "^20.0.0",
